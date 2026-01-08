@@ -5,15 +5,15 @@ if (!variable_global_exists("MID_MIDDLE")) {
 
 // Define the 9 grid positions
 grid_positions = [
-    [100, 200],   // UP_LEFT
-    [175, 200],   // UP_MIDDLE
-    [250, 200],   // UP_RIGHT
-    [100, 275],   // MID_LEFT
-    [175, 275],   // MID_MIDDLE
-    [250, 275],   // MID_RIGHT
-    [100, 350],   // DOWN_LEFT
-    [175, 350],   // DOWN_MIDDLE
-    [250, 350]    // DOWN_RIGHT
+    [200, 200],   // UP_LEFT
+    [264, 200],   // UP_MIDDLE
+    [328, 200],   // UP_RIGHT
+    [200, 264],   // MID_LEFT
+    [264, 264],   // MID_MIDDLE
+    [328, 264],   // MID_RIGHT
+    [200, 328],   // DOWN_LEFT
+    [264, 328],   // DOWN_MIDDLE
+    [328, 328]    // DOWN_RIGHT
 ];
 
 // Start at middle position

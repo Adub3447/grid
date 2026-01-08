@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"spr_grid",
   "bboxMode":0,
-  "bbox_bottom":249,
+  "bbox_bottom":191,
   "bbox_left":0,
-  "bbox_right":249,
+  "bbox_right":191,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -16,7 +16,7 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":250,
+  "height":192,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"106fb360-e4b6-48e8-9b62-93407e5a79eb","blendMode":0,"displayName":"default","isLocked":false,"name":"106fb360-e4b6-48e8-9b62-93407e5a79eb","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":250,
+  "width":192,
 }
