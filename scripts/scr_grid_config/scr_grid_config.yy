@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_grid_config",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_grid_config",
+  "parent":{
+    "name":"Controllers",
+    "path":"folders/Controllers.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
